@@ -131,6 +131,15 @@ That is [[Wesley Crane|Wesley]]'s exact move, performed by the heroes, for good 
 - Keep it distinct from [[Russ]] and [[Wade Vance]], who are Filter-resistant **organically**, through grief and love. Surgical vs. earned; the contrast should sting.
 - Decide before the PCs have it whether an **unwilling** target is mechanically possible. They will try to weaponize it.
 
+## Release — first done in play ([[Session 12 — The Toll|Session 12]])
+
+- **Subject:** [[Lowell Brandt]]'s white print in [[The Wash]].
+- **The counter-claim:** the glass pendant from his shoebox. Denny drank the cure and the empty glass **filled with something black that leans toward the mill.** That was proof the errand was finished.
+- **The hold:** the burn runs for a set number of rounds while the party holds the room. Here the ghost **manifested at the print and fought the release** through a possessed gremlin.
+- **Result:** the ghost released and the crossing quiet. Nobody was hurt by the ritual itself. The release imagery used at the table wasn't recorded; the Wash sheet's version is thirteen steps of light.
+- **What the party knows:** white = dead + ghost; burn something *finished* on it. They have **not** learned the black-print Filter-break. Old Man still carries Ren's question list (the strongest accidental fit) and hasn't used it.
+
+
 ## Open dials
 
 - **Does burning destroy the print or transform it?** Proposed: the white ash **lifts off the stone**, leaving clean rock. Rhymes with the sigil-clear in Ep3 ("the chalk goes to ordinary dust").
@@ -145,3 +154,5 @@ That is [[Wesley Crane|Wesley]]'s exact move, performed by the heroes, for good 
 
 ## Source
 Conversation, 2026-08 — nullprint consumption model, black/white colour tell, open vs. closed prints, restoration and release, the skim, the de-hollowing horizon. **Revised 2026-08-28:** prints fade *to nothing* on recovery rather than persisting for years (only terminal and dead cases endure), and **the notch** added. **Revised 2026-10-17 (Session 9 prep):** the restoration rite retired in favour of **the threshold rule** (literal, carried counts; reconstitute at the live print); re-falls deepen the print; **Henry Voss reframed as a cycler**; the black-print **filter-break** ritual added with its own object (the *unfaced thing*); **wrong objects won't catch**, retiring "release on a black print kills."
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
