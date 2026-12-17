@@ -162,6 +162,14 @@ She **becomes**, by degrees, in plain sight: belonging → status → rationaliz
 - **Continuation-regardless:** if Wesley dies pre-equinox, **Dominique completes the ritual** — unless pulled back.
 - **Reachable — but only just.** Not won by Time-Points disposition. Reachable only if a PC refuses the misdirection and **sees her.** If the ritual succeeds, she's **corrupted, not sacrificed.**
 
+## Episode 4 — as played
+
+- **Session 9:** Bash brought her to the Historical Society; she recognised Mercer's hand on the Debrief card and took him to **Wesley** (the photocopies came from that). Dinner at Bash's: told after the fact about the delve and dying. **She asked to be told *before* next time**, and declined to come along.
+- **[[Session 11 — The Vigil|Session 11]]: not at the vigil.** No reason given at the table *(needs a mundane one, e.g. a Saturday shift)*.
+- **Sessions 10 and 12:** not involved. Whether anyone told her **before** either delve, as she asked, was not recorded. Score it either way.
+- **Ledger:** still **+4** as of Session 7. **Unscored since:** Session 9's after-the-fact telling, the photocopy credit (+2 if Bash credited her aloud to a third party, −1 if absorbed), and whether she was told before the Session 10 and 12 delves.
+
+
 ## TBD
 Episode seeding of her drift · when her intelligence reaches Wesley · how the heir reveal drops · the precise "terrible thing" the Window shows · **whether the Adult Access ladder should be promoted to [[Systems]]** · **who the other Mercers are** · whether the Historical Society job becomes a scene location before Act 2.
 
@@ -170,3 +178,5 @@ Episode seeding of her drift · when her intelligence reaches Wesley · how the 
 
 ## Source
 Bash_Whitlock_character_description.docx; Session 0 player notes; rival-party reframe (2026-06). Fracture framework 2026-07-31. Affinity tracker, Adult Access ladder and alternative-heir branch 2026-08-29. **[[Session 7 — Second Shift]] (2026-09-25): Historical Society job established, confrontation did not fire, ledger opened at +4.**
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
