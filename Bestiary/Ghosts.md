@@ -81,6 +81,15 @@ CR 4 against four level-2 kids is lethal, so **don't run it as a kill encounter*
 
 Per the [[The 1991 Mill Incident|1991]] ruling: **the seven who died are all still active**, in and around [[The Mill]], and always have been. Nobody has ever separated one out because everything about the mill grounds is wrong and always has been. That's an Act-2 reveal sitting in the party's most-travelled location.
 
+## As played — Lowell ([[Episode 4 — The Crossing|Episode 4]])
+
+- **At the anchor:** a three-round fight at the crossing. Possession was **resisted** (Tank). Dropped to 0, the ghost **fell in the exact shape of its white print**, then re-formed up the road. That is now the standard identification beat: **a beaten ghost shows its print.**
+- **Broadcast reached a listener:** Eddie heard Lowell in his head after the fight. He was the one person who knew the voice.
+- **At the print, in the dungeon:** when the party started the release burn, **the ghost manifested at its own print** and **possessed a dungeon creature** (a gremlin archer) to stop them, using it to turn the room against the party. When the host fell it came out and fought directly. **Turn Undead works on it.**
+- **New canon from play:** a ghost **can ride dungeon natives**, and **it fights its own release.** Keep the theme: not malice, but a file defending itself, or plain fear.
+- **Released** by burning the finished-errand object on the print. See [[Nullprints]].
+
+
 ## Open dials
 
 - **In-world naming.** Doctrinal Certaintist term for a remainder (unfiled stack / loose imprint) is unwritten. Town/kid slang is unwritten.
@@ -92,3 +101,5 @@ Per the [[The 1991 Mill Incident|1991]] ruling: **the seven who died are all sti
 
 ## Source
 Conversation, 2026-08 — ghost design pass: hollowed-death origin, the no-testimony broadcast rule, anchoring topside, possession-as-commute with the death blind spot, folklore-disperses-but-doesn't-kill, release via the nullprint counter-claim, and the deliberate absence of a Nightmare Engine source. Supernatural's salt-and-burn as the acknowledged model, with the "remains" relocated from the grave to the dungeon.
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
