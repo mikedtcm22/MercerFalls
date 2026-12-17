@@ -16,7 +16,7 @@ Up: [[Factions & Groups]]
 
 **The PCs: dungeon-touched kids who took [[The Embers]] at the moment the entity was ready — the only people in Mercer Falls who can both see what's happening and act on it. Not fated; just the ones who walked in at the right time.** As of Session 0, a **four-kid party that does *not* start as a cohesive friend group** — a chain of asymmetric connections that the mill pulls taut for the first time.
 
-## The roster (locked after Session 0) — level 3 after Episode 3
+## The roster (locked after Session 0) — level 4 after Episode 4
 - **[[Old Man]]** — Human Bard, 16. The party face; Order he *took on himself* (the family manager), now lurching toward Chaos. [[The Districts|Flats]]. *Player: Zack. Subclass: not yet chosen.*
 - **[[Bash Whitlock]]** — Rock Gnome Artificer (**Artillerist**), 13. The brain / research engine; Order as *epistemology* (the readable universe), seduced by data not words. [[The Districts|Flats]]. *Player: Tim.*
 - **[[Gern]]** — Cleric (**Order Domain**). The homeschooled rich kid; Order *inherited whole* (a strict religion), trying on new eyes this summer. [[The Districts|the Heights]]. *Player: Kenny.*
@@ -69,8 +69,24 @@ The other eligible kids matter structurally: the four who become [[Wesley's Recr
 
 **Places that are theirs:** [[The Debrief Station]] (a room Wesley has never found), and a known emergency exit from mid–Floor 1.
 
+## After Episode 4 ([[Session 12 — The Toll|Session 12]])
+
+**Level 4.** All four ember-bearers active; no hollowings in the Ep4 finale.
+
+| Change | Detail |
+|---|---|
+| **Returned** | **Ren's notebook**, with her bag and medal, back to Ren (Session 11). |
+| **Spent** | Lowell's pendant glass, filled black after Denny's cure and burned on his white print. |
+| **Gained** | Bash's **Alchemy Jug** among his replicated items (what it replaced: not recorded). |
+| **Bash** | Photocopies A–C of the Mercer compendium (from Wesley's hands). |
+| **Old Man** | Ren's question list (unburned). A pending job at the Center. |
+| **Still unconfirmed** | The Debrief Station card. Lowell's finger bone (Credo's find). The box's notebook and scraps (Alma, Eddie, or the party). |
+
+
 ## Table logistics
 **From Episode 4: Wednesdays, 7 p.m.** Session transcripts are captured by the Discord tool *Archivist* (see the in-fiction rhyme in [[The Cataloguing Office]]).
 
 ## Source
 Campaign Bible v0.4 §1 (High Concept), §5 (The Embers); Session 0 player notes (2026-06) — roster, relationship web, four-reasons. **2026-10-01:** level 3, subclasses (Gern Order, Bash Artillerist), players, post-Ep3 loadout, and schedule — [[Session 8 — Second Shift]].
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
