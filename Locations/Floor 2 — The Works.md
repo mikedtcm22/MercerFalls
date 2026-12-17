@@ -181,6 +181,15 @@ This turns the whole floor into boss prep without a single extra rule, and it is
 - **[[Elias Mercer]]** — rooms 8, 9, and 12 are all Mercer-era and all predate the gremlins. Floor 2 is where Mercer stops being a name in papers and becomes a previous *user* of this place.
 - **[[Wesley Crane]]** — his tallies continue through [[The Tollgate]]. **He has reached the Long Gallery** (Ep5 cold open) and, after Ep5, holds a live Floor-2 foothold there — the staging point for the Gathered Dust harvest.
 
+## As played — Episode 4 ([[Session 10 — The White Print|Session 10]], [[Session 12 — The Toll|Session 12]])
+
+- **First visit (Session 10):** Bash, Gern and Tank reached [[The Wash]]. They recovered Ren's bag and medal (exact spot not recorded) and saw Lowell's white print. A wandering fight with **Scrappers and Sparkjacks**; the Sparkjacks never got off a shot.
+- **[[The Tollgate]] (Session 12): the campaign's first full negotiation.** The party ran **Higher Authority on a lie**: a boss (who doesn't exist) was supposed to let them through. **Bash conjured the Foreman a mug of beer with his Alchemy Jug** and let him keep the mug. Deal: **free passage, unmolested, as long as he keeps the beer.** He told the crew to stand down.
+- **The Wash (Session 12):** the crew stood at the edges until **Lowell's ghost possessed an archer** and shot at the party. The party hit back, so the whole crew engaged. **The Foreman joined around round 2–3.** The release completed and nobody went down.
+- **Canon from play:** **gremlins love beer.** The Foreman holds a mug and believes in a "boss" who sends kids through. Everything killed in the Wash replenishes.
+- **Open:** the Foreman's fate (dead, yielded, fled) and what he thinks of the party now; whether the sluice was worked during the fight.
+
+
 ## Open dials
 
 - **Stat tuning** for the Shift Boss and the Spider Gremlin, set once the arrival level is known (3, 4, or 5).
@@ -197,3 +206,5 @@ This turns the whole floor into boss prep without a single extra rule, and it is
 
 ## Source
 Design conversation, 2026-09 — floor theme and gremlin reskin, the 13-room roster, the linear-spine-plus-late-fork structure, the three Rube-Goldberg machines, the ductwork emergence rule, the Bucket Line's hatch link to Floor 1 room 8, the reinforcement ledger, and the Ep4/Ep5 room assignments. Supersedes the "Floors 2–5 await detailed design" placeholder in [[The Mill Sector]] for Floor 2 only. **Conversation, 2026-10-17** — Ep5 rebuilt: Long Gallery becomes the twin's room and the vampire's lair; Rotunda's Ep5 role retired (design kept); Tribute Chute target opened.
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
