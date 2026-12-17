@@ -135,6 +135,16 @@ Wesley is the only adult in Mercer Falls who will say *"I can teach you that,"* 
 > [!note] How the Center gets in first
 > Somebody has to look after her for nine days. Her mother will, badly. And [[The Community Center|the Center]] brings meals to families in trouble. **Nine days of quiet, genuine kindness to the Sołtys house, before Ren is awake to see it** — now to a house with **both** children gone. *(Confirmed in play, Session 9: Eddie on the porch with the Pyrex.)*
 
+## Session 11 — the notebook goes home
+
+- **[[Session 10 — The White Print|Session 10]]:** Bash, Gern and Tank recovered her **bag and medal** on Floor 2 (exact spot not recorded).
+- **[[Session 11 — The Vigil|Session 11]]:** Bash and Old Man brought them back the night of the vigil. Her mother said Ren was asleep; **Old Man persuaded her** (a very good roll) to let them sit with Ren a few minutes. Ren came down and ate cereal with them, nonchalant and barely reactive. She recognised them, said hello, and took her **bag, her medal, and her notebook.** Then she went back upstairs.
+- **Resolved:** *who holds the notebook* → **Ren.** The party no longer has it. The **notebook-to-mother burn is permanently off the table.**
+- **Still with Old Man:** her **question list** (*Can I come next time?*). It went unburned; nobody stopped at her print in [[Session 12 — The Toll|Session 12]].
+- **Under the lost-day rule she won't remember the kitchen.** *Dial (proposed):* autopilot Ren kept writing out of habit, so she finds their visit logged in her own hand.
+- **Wakes ~Saturday 20 July**, Tomek still gone. That is the Ep5 road to Wesley.
+
+
 ## Open dials
 
 - Her **saving-grace line** isn't locked. Currently around *"you were right and nobody asked you."*
@@ -149,3 +159,5 @@ Wesley is the only adult in Mercer Falls who will say *"I can teach you that,"* 
 
 ## Source
 Design conversation, 2026-08 (the notebook-as-defence-against-forgetting, the compounding deduction, the hollowed-by-her-own-methodology ending). Played detail from [[Session 5 — Second Shift]] and **[[Session 7 — Second Shift]]** — gymnastics, finding the Ruth anomaly unaided, the agreed meet-up with Old Man. **[[Session 8 — Second Shift]] (2026-09-30):** hollowed with Tomek in the Vestibule after the Siren's death; the unanswered scream; the party read the notebook; the Wesley motive sharpened by Tomek's second hollowing. **[[Session 9 — The Crossing Remembers]] (2026-10-15) and prep (2026-10-17):** her mother seen; the bag and medal; the envelope of questions; the threshold rule and search-and-rescue branch; the unfaced-thing watch.
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
