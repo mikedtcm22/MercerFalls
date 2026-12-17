@@ -189,6 +189,19 @@ After Session 8 cleared his Room-8 sigil, [[Wesley Crane|Wesley]] had no foothol
 
 ---
 
+## Inputs from Episode 4 (as played)
+
+Logged 2026-12-16 from [[Session 12 — The Toll|Session 12]]. See [[Episode 4 — The Crossing]].
+
+- **Party level 4.** All four ember-bearers active.
+- **[[Old Man]] asked Wesley for a job at [[The Community Center]].** Wesley was delighted. Eddie is a coworker, and the meal runs go to the Sołtys house.
+- **[[Ren Sołtys|Ren]] has her notebook back** and wakes ~Saturday 20 July. Old Man holds her question list.
+- **Wesley's threads:** Alma (the cure from under the mill), Mrs. Sołtys, Bash's thanks, Old Man's job ask. Whether he knows the kids delve is **open**.
+- **Floor 2 state:** the Tollgate Foreman holds a beer mug and believes a "boss" sent the kids through. **Gremlins love beer** (Bash's Alchemy Jug). The Foreman's fate after the Wash fight is **open**. Wesley re-delves this floor during Ep5, past the Tollgate.
+- **Unplayed, available:** [Ep4 epilogue — the week between](https://claude.ai/artifact/5rd1x7BYWrCWg127mgsWvx). It has two options per PC, each restaging their Awakening choice in town with a rival or Dominique, plus **Bash's Window glimpse**.
+- **DM intent (stated 2026-12-15): the vampire arc may run two parts, Ep5–6.** If the party fails to stop **the ritual in Ep6**, the full vampire is **released into Mercer Falls** and becomes the new big bad while Wesley goes quiet for a while. Bash's prepared Window glimpse shows the origin of that future: Russ's mirror empty and black, a tall figure walking into the quarry bonfire, curtains drawn at noon, a voice Bash knows saying *"Come in."*
+
+
 ## Open dials
 
 - **Working title** — "The Mirror" is provisional.
@@ -223,3 +236,5 @@ After Session 8 cleared his Room-8 sigil, [[Wesley Crane|Wesley]] had no foothol
 
 ## Source
 Conversation, 2026-10-17 — Episode 5 redesign: vampire guard in the Mercer glass, Wesley's cold-open death and the relic ruling, the guardian lock, the *Lost Boys* half-vampire clock with Cole, Zander as rival investigator, the mirror as ritual item #1 and the item-race kickoff. Supersedes [[Episode 5 — The Long Glass]] and [[Episode — The Mirror]].
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
