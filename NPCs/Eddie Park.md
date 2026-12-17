@@ -108,8 +108,19 @@ And if he does, **Gern is doing to Eddie exactly what Wesley does** — handing 
 
 **Not [[Episode 3 — The Crossing]].** Eddie is the episode's key *witness*, not the person in danger — deliberate variety against [[Ricky Vance|Ricky]]'s capture. His qualifier happens on a later [[Wesley Crane|Wesley]] expedition; timing TBD. See [[The Other Party (Rival or Evil)]].
 
+## Episode 4 — as played (Sessions 9–12)
+
+- **Session 9:** delivered Center meals to the Sołtys porch; the thin chain he tucks away (a cross: *"Lot of good it did"*); invited the party to the vigil. Old Man's Jars of Clay offer warmed him a little.
+- **[[Session 11 — The Vigil|Session 11]]:** at the vigil. **Gern talked with him at length about Lowell** *(tone not recorded)*. He went to light candles at the crossing for Lowell and Ray, and the party went with him. After the ghost fight, shaken, **he heard Lowell in his head**: something he took. He decided it was the chain, and **remembered the box under the church floor.** His line about it: *"I never had the heart to open it, but I heard something rattle like jewelry when I was putting it back."*
+- **[[Session 12 — The Toll|Session 12]] (per the sheets):** led them into Grace Tabernacle after the service and lifted the vestry board; had them open the box and hand him things; walked them to Alma's, where she held onto him at the door; broke down on the ramp afterwards (*"A whole year."*). He was inside the whole errand.
+- **Not played:** his *"I'm going out to the tracks Tuesday."*
+- **Open:** his disposition after the episode (it turns on whether Gern preached or asked), and whether the Hollis exoneration chronology ever came out. **Old Man may now be his coworker at the Center.**
+
+
 ## Connections
 [[Gern]] · [[Lowell Brandt]] · [[Wesley Crane]] · [[Reverend Hollis]] · [[The Community Center]] · [[Wesley's Recruits]] · [[The Cast and the Permanent Cast]] · [[The Negotiation System]] · [[The Other Party (Rival or Evil)]] · [[Episode 3 — The Crossing]] · [[The Equinox Ritual]] · [[Certaintism]] · [[Old Man]]
 
 ## Source
 wesley bizarro plot v5 §3 · campaign bible v0.4 §9 · **Full rebuild, conversation 2026-08:** the belonging/conviction inversion against Gern-as-played, the chosen-faith-that-broke origin, [[Lowell Brandt]] as the lost cause, the three-layer guilt, the chronology exoneration, and the "don't believe, just be useful" pressure-point. Supersedes the lonely-brilliance draft and the Mercer-annex tie.
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
