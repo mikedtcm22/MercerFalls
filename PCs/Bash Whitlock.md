@@ -1,10 +1,10 @@
 ---
 aliases: [Bash, Sebastian Whitlock]
-created: 2026-06-25
+created: 2026-06-25T00:00:00.000Z
 domain: PCs
-level: 3
+level: 4
 pc_class: Artificer (Artillerist)
-source: [embers_bash_whitlock_arc_and_battle_plan.md, embers_awakening_scene_design.md, Bash_Whitlock_character_description.docx, session transcript 2026-09-30, DM note 2026-10-01 (subclass)]
+source: [embers_bash_whitlock_arc_and_battle_plan.md, embers_awakening_scene_design.md, Bash_Whitlock_character_description.docx, session transcript 2026-09-30, DM note 2026-10-01 (subclass), Episode 4 as played (logged 2026-12-16)]
 status: canonical
 tags: [embers, pc, bash, order-chaos, artificer, artillerist]
 title: Bash Whitlock
@@ -66,5 +66,20 @@ Knows [[Gern]] via mother-arranged playdates (assigned, not chosen). Connected t
 > **Session 7:** charmed round 1 and dropped by the Siren; told Dominique everything before she had to ask; **Mended [[Ruth Bielak|Ruth]]'s tape player** — *"I just signed her death warrant"* — and **built [[The Modded Talkboy]]**.
 > **Session 8:** declined to carry the Talkboy (*"likes making them, not using them"*); put the crossbow bolt in the Siren that left her on her last legs; **noticed the decades of dust** in the cabin and found **the Debrief card**; pushed to read **Ren's notebook** (*"more of a suggestion"*); built the poisoned stew's bowl; laid the grease and ball bearings that covered the Pit Room retreat. Inferred from *TANK WUZ HEAR* that the dungeon moves **forward in time**, not on a loop. **Ruth's death warrant never came due** — the Siren's death ended the walking.
 
+## Episode 4 — played (Sessions 9–12)
+
+> [!note] Full accounts in [[Session 9 — The Crossing Remembers]], [[Session 10 — The White Print]], [[Session 11 — The Vigil]], [[Session 12 — The Toll]]
+> - **Session 9:** took the Debrief card to the Historical Society; Dominique took him to **[[Wesley Crane|Wesley]]**, who let him photocopy three Mercer pages. Told Dominique after the fact about the delve. Declined the Reading Glass price on his mirror rig (*Dominique knows about the place under the mill*): **locked.**
+> - **Session 10:** on the Saturday delve with Gern and Tank; Ren's bag and medal recovered; first look at Lowell's white print.
+> - **Session 11:** the DM walked him through the photocopies (white print = dead; burn something finished on it). At the vigil **Wesley thanked him** for saying the pages helped. With Old Man, **returned Ren's bag, medal and notebook.**
+> - **Session 12:** sealed the Tollgate deal by **conjuring a mug of beer with his Alchemy Jug.** Gremlins love beer; the Foreman kept the mug.
+> - **Level 4** after the episode.
+>
+> **Replicated items:** the Alchemy Jug is now among them. *Which item it replaced under the cap: not recorded.*
+> **Sheet numbers given by the DM (Dec 2026, at level 3):** AC 14, HP 21, initiative +2, passive Perception 13.
+
+
 ## Source
 [[Source Documents]] — embers_bash_whitlock_arc_and_battle_plan.md; embers_awakening_scene_design.md; Bash_Whitlock_character_description.docx. Awakening choice recorded from play (Sessions 1–2): [[Episode 1 — The Dare — Play Log]]. Household/TP modifier (confirmed unmodified) and Session-3 summary added 2026-07-31: [[Episode 2 — The Hush — Play Log]]. **Episode 3 summary, the replicated-item ruling, and the Artillerist subclass added 2026-10-01: [[Session 8 — Second Shift]].**
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
