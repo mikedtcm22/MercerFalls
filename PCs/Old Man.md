@@ -1,10 +1,10 @@
 ---
 aliases: []
-created: 2026-06-25
+created: 2026-06-25T00:00:00.000Z
 domain: PCs
-level: 3
+level: 4
 pc_class: Bard
-source: [embers_old_man_arc_and_battle_plan.md, embers_awakening_scene_design.md, session transcript 2026-08-28, session transcript 2026-09-30]
+source: [embers_old_man_arc_and_battle_plan.md, embers_awakening_scene_design.md, session transcript 2026-08-28, session transcript 2026-09-30, Episode 4 as played (logged 2026-12-16)]
 status: canonical
 tags: [embers, pc, old-man, order-chaos, bard]
 title: Old Man
@@ -93,5 +93,19 @@ Fellow [[The Districts|Flats]] kid with [[Tank]] (same street). **Old Man and Ta
 >
 > **Let the Ren overshare land now.** She's gone, the notebook is in the party's hands, and the last thing he said to her was "let's meet up."
 
+## Episode 4 — played (Sessions 9–12)
+
+> [!note] Full accounts in [[Session 9 — The Crossing Remembers]], [[Session 11 — The Vigil]], [[Session 12 — The Toll]]
+> - **Session 9:** back from his hollow day on Friday. Offered the Reading Glass price *forget you agreed to meet Ren*, he **declined, and it's locked**: *"I cannot abandon Ren."* He holds **Ren's envelope of questions**.
+> - **Session 10:** did not go down; caught up afterwards.
+> - **Session 11:** at the vigil, **told [[Wesley Crane|Wesley]] he might like to work at [[The Community Center]].** Wesley was delighted. With Bash, returned Ren's bag, medal and notebook, after a **very good Persuasion** got them past Mrs. Sołtys and into the kitchen with Ren.
+> - **Session 12:** the box, Denny, the Tollgate and the Wash.
+> - **Level 4** after the episode.
+>
+> **The Center job is the biggest live thread he carries into Ep5:** Eddie as a coworker, meal runs to the Sołtys house around the time Ren wakes, and Wesley watching a new hire who can lose a whole day.
+
+
 ## Source
 [[Source Documents]] — embers_old_man_arc_and_battle_plan.md; embers_awakening_scene_design.md. Awakening choice from [[Episode 1 — The Dare — Play Log]]. Household/TP and Session-3 summary 2026-07-31. **Session-5 state added 2026-08-29:** fey advantage, the countersong ruling, the dogman disguise, and **the Ren overshare** as a live consequence. **Sessions 7–8 added 2026-10-01:** the notebook, "Remember," the Archivist note, the Pit Room hollowing, lax-household heat gloss.
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
