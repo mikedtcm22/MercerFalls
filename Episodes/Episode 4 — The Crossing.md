@@ -4,9 +4,9 @@ created: 2026-08-02T00:00:00.000Z
 domain: Episodes
 featured_rival: "[[Eddie Park]]"
 monster: "[[Ghosts]] — [[Lowell Brandt]]"
-source: ["conversation 2026-08 (ghost cosmology, Eddie rebuild, Hollis misdirection, the locket)", conversation 2026-08-14 (renumbered 3 → 4), conversation 2026-08-28 (Ep3 handoff revised; print cluster cut)]
-status: outline
-tags: [embers, episode, ghosts, eddie, nullprint, outline]
+source: ["conversation 2026-08 (ghost cosmology, Eddie rebuild, Hollis misdirection, the locket)", conversation 2026-08-14 (renumbered 3 → 4), conversation 2026-08-28 (Ep3 handoff revised; print cluster cut), "as played, Sessions 9–12 (logged 2026-12-16)"]
+status: played
+tags: [embers, episode, ghosts, eddie, nullprint, played]
 title: Episode 4 — The Crossing
 type: episode
 visibility: dm-only
@@ -64,6 +64,27 @@ Up: [[Episodes]]
 > **So the colour tell is now a first-contact reveal here**, not a payoff. Lowell's print is the first white one they've ever seen, and the black/white rule lands cold. That is a cleaner beat than the deduction it replaces — but it means **the tell must be teachable inside this episode.** *(Proposed after Session 9: Bash's photocopy A carries it, and Ren's and Tomek's thinning black prints in the Vestibule supply the contrast on the same delve.)*
 >
 > *(S8 adds: the DM told the table that ember-bearer prints are **faint** and Ren's and Tomek's are **much darker.** Intensity is now known; colour isn't.)*
+
+## As played — the episode in one page
+
+> [!success] Played, Sessions 9–12 (2026-10-15 to 2026-12-16). Party now **level 4.**
+> Lowell Brandt's ghost is **released**, Denny Brandt is **cured** with a permanent limp, and **nobody was hollowed** in the finale. Logs: [[Session 9 — The Crossing Remembers]] · [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]]. Everything below this section is the **design**; where play went differently, the logs win.
+
+| In-world | Session | What happened |
+|---|---|---|
+| Tue 9 July | (cold open) | [[Ray Kubiak]] killed at the mill-road crossing. |
+| Thu 11 – Fri 12 July | 9 | The *Ledger*; the Sołtys house (the bag, the envelope); Eddie with the casserole; Bash meets Wesley at the Historical Society and photocopies three Mercer pages; four Reading Glass questions; Credo finds Lowell's finger bone; the library microfilm. **They solve *who*: Lowell Brandt.** |
+| Sat 13 July, day | 10 | Bash, Gern and Tank go down to Floor 2. **Ren's bag and medal recovered.** **First look at Lowell's white print** in [[The Wash]]. A wandering fight with Scrappers and Sparkjacks. |
+| Sat 13 July, evening | 11 | Out by the Spiral Stair hatch. Photocopies explained: **white print = dead, burn something finished on it.** **The vigil:** Wesley's eulogy; Alma's look at Hollis, who slips out; Old Man asks Wesley about working at the Center. **The crossing:** a three-round fight, Tank resists possession, the ghost falls in the print's shape and re-forms up the road. Eddie hears Lowell and remembers **the box under the church floor.** Bash and Old Man return Ren's bag, medal and **notebook** to hollow Ren. |
+| Sun 14 July | 12 | **The box** at Grace Tabernacle (Hollis: *"Take it."*). **Denny:** Alma breaks the wax, Denny is cured, the empty glass fills black. |
+| Early that week (left vague) | 12 | **The Tollgate:** a Deception about a non-existent boss plus a mug of Bash's Alchemy Jug beer buys free passage. **The Wash:** Lowell appears at once, possesses a gremlin archer, and baits the party into fighting the crew; the Foreman joins; Turn Undead; nobody drops. **Lowell released.** Home for dinner. |
+
+**Where it leaves Episode 5:**
+- **Old Man has asked Wesley for a job at the Center.** Wesley was delighted.
+- **Wesley's intel pipes are all live:** Bash thanked him for the photocopies; Alma now has a cured son and a box from under Hollis's floor; Mrs. Sołtys knows a boy was "up by the mill." Whether he knows the kids delve is **open**.
+- **[[Ren Sołtys|Ren]]** has her notebook back and wakes ~Saturday 20 July. Old Man still holds her question list.
+- **Floor 2 is open.** The Tollgate Foreman has a beer mug and a lie on his books. His fate after the Wash fight is open.
+- **Unplayed and still available:** the [Ep4 epilogue sheet](https://claude.ai/artifact/5rd1x7BYWrCWg127mgsWvx) (two options per PC for the week between, and Bash's Window glimpse) and Eddie's Tuesday visit to the tracks.
 
 ## Design commitments
 
@@ -218,6 +239,17 @@ Mercer's register is **clinical and industrial**: no sides, no enemy, no salvati
 - **Crossing gates (proposed):** if the party pushes the county, Wesley "makes a few calls" and gets the credit. Gates won't stop Lowell — they're inside his blind spot.
 
 ## Open dials
+
+> [!note] Resolved by play (Sessions 10–12)
+> - **Where the colour tell landed:** photocopy A, plus the DM's explanation to Bash at the table (Session 11).
+> - **The recognition beat:** the ghost fell in the exact shape of the print at the crossing (Session 11).
+> - **The box:** under the Grace Tabernacle vestry floor; Eddie lifted the board (Session 12).
+> - **Who holds Ren's notebook:** Ren. Returned by Bash and Old Man (Session 11).
+> - **Whether burning works:** it does. The black-filled pendant glass burned on Lowell's white print released him (Session 12). The release imagery used at the table wasn't recorded.
+> - **Ghost tuning at level 3:** ran twice; possession was resisted once and a Turn Undead landed once.
+> - **A ghost in the dungeon:** Lowell manifested at his print during the burn and possessed a gremlin. (The proposed "ghosts can't enter the dungeon" fix is moot for a ghost at its own print.)
+> - **Party level:** 4 after the episode.
+
 - Stat tuning for the ghost at **level 3** ([[Ghosts]]) — *proposed in B2.*
 - Whether burning destroys the print or lifts it as ash. *(Branch B uses: lifts off in one piece "like a man setting down a heavy coat.")*
 - ~~Ray Kubiak's name~~ — *locked in play.* The survivor's identity — *proposed: Joanne Pietrowski.*
