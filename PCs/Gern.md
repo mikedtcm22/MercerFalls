@@ -1,10 +1,10 @@
 ---
 aliases: []
-created: 2026-06-25
+created: 2026-06-25T00:00:00.000Z
 domain: PCs
-level: 3
+level: 4
 pc_class: Cleric (Order Domain)
-source: [Session 0 player notes (2026-06), "Gern arc & Awakening-test design (conversation, 2026-06)", session transcript 2026-09-30, DM note 2026-10-01 (subclass)]
+source: [Session 0 player notes (2026-06), "Gern arc & Awakening-test design (conversation, 2026-06)", session transcript 2026-09-30, DM note 2026-10-01 (subclass), Episode 4 as played (logged 2026-12-16)]
 status: canonical
 tags: [embers, pc, gern, order-chaos, cleric, order-domain]
 title: Gern
@@ -94,5 +94,19 @@ Gern came to the mill on a **dare**, taken gladly and at face value — being in
 >
 > **Level 3: Order Domain.** Mentioned wanting Spiritual Weapon; had weighed Life (for Aid) before settling.
 
+## Episode 4 — played (Sessions 9–12)
+
+> [!note] Full accounts in [[Session 9 — The Crossing Remembers]], [[Session 10 — The White Print]], [[Session 11 — The Vigil]], [[Session 12 — The Toll]]
+> - **Session 9:** used the Reading Glass on itself (paid: **his memory of visiting Ruth**, the visit where he asked Dominique to join the crew) and at the crossing (paid: **that the Spiral Stair sigil is the hooded man's**; Bash retains it). Explained the Glass openly to the party: the conceal-or-not dial is resolved.
+> - **Session 10:** on the Saturday delve; **the DM pointed out the shape of Lowell's white print to him.**
+> - **Session 11:** at the vigil, **talked with Eddie at length about Lowell** *(tone not recorded: preaching vs. asking moves Eddie's Interest).* At the crossing he saw the ghost fall in the print's shape.
+> - **Session 12:** **Turn Undead** on Lowell's ghost in the Wash, during the release.
+> - **Level 4** after the episode.
+>
+> **Still falters** on the sigil comparison, and if Dominique raises the Ruth visit.
+
+
 ## Source
 Session 0 player notes (2026-06); Gern arc & Awakening-test design (conversation, 2026-06). See [[Order and Chaos]], [[The Embers]], [[The Entity]], [[The Ember Chamber]]. Awakening choice recorded from play (Sessions 1–2): [[Episode 1 — The Dare — Play Log]]. Household/TP modifier and Session-3 summary added 2026-07-31: [[Episode 2 — The Hush — Play Log]]. **Episode 3 summary and Order Domain subclass added 2026-10-01: [[Session 7 — Second Shift]], [[Session 8 — Second Shift]].**
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
