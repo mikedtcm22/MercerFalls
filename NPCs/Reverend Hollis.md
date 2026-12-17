@@ -34,8 +34,17 @@ The turn that makes him more than a decoy: **he is right about Wesley.** His con
 > [!note] DM-only
 > Hollis is **not Filter-touched** in any special way — his alarm about Wesley is ordinary jealousy that happens to land on the truth, not perception of the anomalous. Keep him a mundane human. If the players later realize Wesley is the villain, his "I told you so" should sting *because* they had the warning and threw it away.
 
+## In play — Episode 4
+
+- **The vigil ([[Session 11 — The Vigil|Session 11]]):** he stood in the Center's doorway, unnoticed until Alma said *the only church that opened its doors to us* and gave him a pointed look. **He slipped out in the middle of her remarks.** Publicly shamed.
+- **The box ([[Session 12 — The Toll|Session 12]], per the sheet):** still robed after the Sunday service, he found the party and Eddie in his vestry. Sour, then: *"Take it. Take all of it."* He didn't watch them leave.
+- **The misdirection is working:** the box came out from under his floor, and Alma reads that as his fault. It's a true fact with a wrong inference.
+
+
 ## Connections
 [[Wesley Crane]] · [[The Library]] · [[The Community Center]] · [[Russ]] · [[The Reality Filter]] · [[Episode 2 — The Hush]] · [[Episode 2 — The Hush — Town-Time Investigation Map]]
 
 ## Source
 Conversation 2026-07 (Episode 2 red herring for the hooded-man slow burn). Relocated to the Library microfilm with the self-concealing dirt-on-Wesley staging; church demoted to an unlock follow-up (conversation, 2026-07).
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
