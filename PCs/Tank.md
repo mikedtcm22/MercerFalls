@@ -2,8 +2,9 @@
 aliases: []
 created: 2026-06-25T00:00:00.000Z
 domain: PCs
+level: 4
 pc_class: Barbarian
-source: [Session 0 player notes (2026-06), "Tank arc & Awakening-test design (conversation, 2026-06)"]
+source: [Session 0 player notes (2026-06), "Tank arc & Awakening-test design (conversation, 2026-06)", Episode 4 as played (logged 2026-12-16)]
 status: canonical
 tags: [embers, pc, tank, order-chaos, barbarian]
 title: Tank
@@ -92,5 +93,17 @@ The **father's name** and specifics; how/when the prank-truth surfaces to Bash &
 > [!note] Full account in [[Episode 2 — The Hush — Play Log]]
 > Enlisted by [[Dominique Ferraro|Dominique]] to protect [[Bash Whitlock|Bash]] from the smear; shut down the practice-squad rumor with an **Intimidation 21** at [[The School Gym|the gym]]; **told Bash the truth about the prank** (well-received, if heated); refused to engage with Gern's nullprint evidence; still carries **one Hush spore-dose** and was stalked by the creature's voice-mimicry and clicking at the session's close.
 
+## Episode 4 — played (Sessions 9–12)
+
+> [!note] Full accounts in [[Session 9 — The Crossing Remembers]], [[Session 10 — The White Print]], [[Session 11 — The Vigil]], [[Session 12 — The Toll]]
+> - **Session 9:** the Sołtys house (mistaken for "Zach"; let slip he'd been "up by the mill"); took Mrs. Sołtys's ask to find Ren's bag. Reading Glass prices paid: *signal whistles are for humans*, and ***Ricky Vance has a weird chronic problem with his hands lately*** (gone for good; see [[Ricky Vance]]). Carries Mercer's paper III and the Room-11 key.
+> - **Session 10:** on the Saturday delve that brought the bag back. His promise was kept, though Bash and Old Man made the delivery.
+> - **Session 11:** at the crossing, **Lowell tried to possess him and he resisted.**
+> - **Session 12:** the Tollgate and the Wash fight.
+> - **Level 4** after the episode.
+
+
 ## Source
 Session 0 player notes (2026-06); Tank arc & Awakening-test design (conversation, 2026-06). See [[Order and Chaos]], [[The Embers]], [[The Entity]], [[The Ember Chamber]]. Awakening choice + spore-mark recorded from play (Sessions 1–2): [[Episode 1 — The Dare — Play Log]]. Household/TP modifier and Session-3 summary added 2026-07-31: [[Episode 2 — The Hush — Play Log]].
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
