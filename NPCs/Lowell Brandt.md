@@ -129,8 +129,22 @@ Full rules in [[Ghosts]]. Lowell-specific:
 - **The lethal window is a train on approach** — roughly ninety seconds, twice a week. Otherwise he's dread. The freight timetable is public and a two-TP investigation converts directly into survival.
 - **His remains in play:** Credo found **a human finger bone of his** in the ballast (Session 9). It's a remnant, not a choice — never a counter-claim. Proposed: burning it topside quiets him until the next train, and the smoke leans uphill toward the mill.
 
+## Released — as played (Episode 4)
+
+> [!success] Lowell is gone. The crossing is quiet.
+> Released in [[Session 12 — The Toll|Session 12]]. Full account in [[Episode 4 — The Crossing]] and the session logs.
+
+- **The crossing, [[Session 11 — The Vigil|Session 11]].** He came for Eddie's candles. A three-round fight: he tried to possess **Tank, who resisted**. Beaten, he **fell in the exact shape of his white print**, then re-formed up the road and kept walking. **Eddie heard him** afterwards, talking about something he took, and remembered the box.
+- **The box, Session 12.** Under the Grace Tabernacle vestry floor, three layers: the *wet room* scraps on top, the **DENNY** envelope with the sealed glass pendant in the middle (*Right pocket. Not a word to Alma till it's done.*), and the notebook at the bottom (*For D.*; last entry *Tomorrow. He says he can take me down.*). The "he" is never named.
+- **The errand finished.** Alma broke the wax and **Denny drank it: cured, with a left-leg limp that stays.** The empty glass filled with something black that leans toward the mill. That was the counter-claim.
+- **The release, in [[The Wash]].** When the burn started he **appeared at once** (DM call: the crew was standing down), **possessed a gremlin archer** and shot at the party, baiting them into a fight with the whole crew. When the archer fell he came out of it and hurt them. **Turn Undead** landed on him. The burn completed and **he was released.**
+- **He fought his own release.** Read it as the file defending itself, or plain fear: not malice.
+
+
 ## Connections
 [[Eddie Park]] · [[Wesley Crane]] · [[Reverend Hollis]] · [[The Community Center]] · [[Ghosts]] · [[Nullprints]] · [[Floor 2 — The Works]] · [[Episode 4 — The Crossing]] · [[Session 9 — The Crossing Remembers]] · [[Hollowing and Agency-Loss]] · [[Gern]] · [[The Mill]] · [[The Reading Glass]] · [[Ray Kubiak]]
 
 ## Source
 Conversation, 2026-08 — Episode 3 design: the mentor's own motive (Denny's illness), the elixir discovered and lost to the hollow-walk, the weekly restoration cycle and the Severance duality, the one-directional filing rule and the church shoebox, the emotional truth as the release counter-claim, and the Pit Room as the live print. **Revised 2026-10-17 ([[Session 9 — The Crossing Remembers|Session 9]] prep):** Severance step 2 rewritten for the threshold rule (Wesley waits at the print); live print moved to the Wash per Ep4; counter-claim aligned with the decided rule (the refilled vial); Session 9 table facts added; date and hollowing-count conflicts flagged with proposed fixes.
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
