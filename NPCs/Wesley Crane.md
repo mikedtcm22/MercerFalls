@@ -105,6 +105,15 @@ He's been bringing people down for a while — as labor, and as hollowing-candid
 > [!note] Episode 5 (planned, 2026-10-17)
 > **Cold open:** working the bolts on the Mercer twin in [[The Long Gallery]] — ritual item #1 — he wakes its guard, a vampire, and is killed (identity never shown). He **won't fight it again**: it beat him in one exchange, he doesn't know what it is (he's never seen *The Lost Boys*), and it now hunts topside where his relic doesn't protect him. **He waits for the kids to kill it**, then takes the mirror and leaves a fresh Floor-2 exit sigil — the start of the item race. Recruitment beats with [[Zander Pruitt]]: *"I believe you"*; or, if Zander's brother turned, the offer to "take care of him." See [[Episode 5 — The Mirror]].
 
+## In play — Sessions 11–12 (Episode 4)
+
+- **The vigil ([[Session 11 — The Vigil|Session 11]]):** gave Lowell's eulogy. Came over to **Bash** about the photocopies and was very happy they'd helped. **[[Old Man]] said he might like to work at the Center; Wesley was delighted.** No start date set at the table.
+- **Never seen in [[Session 12 — The Toll|Session 12]].** The party cured Denny with Lowell's elixir and released Lowell in the Wash, out of his sight.
+- **Now live:** the Alma pipe above fires. **Alma tells the Center** that the medicine came from under the mill and that kids brought it, so Wesley learns what Lowell was searching for. With Bash's thanks, Mrs. Sołtys's "boy up by the mill," and Old Man asking for a job, he has four threads in a week. *(Whether he knows they delve: **open**. Prep recommendation: not yet, and he finds out this week.)*
+- **The Tollgate Foreman** now believes a "boss" sent a group of kids through. Wesley's tallies run past the Tollgate, and he re-delves Floor 2 during Ep5.
+- **The crossing:** the gates-and-halo proposal stands (he "makes a few calls"). Gates would now guard nothing, since Lowell is released.
+
+
 ## Long arc: Order's user → Chaos's champion
 - **Phase 1 (Sessions 1–late Act 2): Order's User.** Power/knowledge-hungry; building a clockwork community via the community center; recruits are parts in his structure, valued but not as individuals.
 - **The Break (late Act 2):** a [[The Mercer Mansion]] document (the Mercer papers) makes the previous-user truth unavoidable. He sees his own future in [[Elias Mercer]]'s. There isn't enough self left to recover.
@@ -127,3 +136,5 @@ He also pulls [[The Keystone Theft]] around the Floor 3 window — confirming he
 
 ## Source
 campaign bible v0.4 §2, §5, §6 (376–568), §9 (Wesley at Equinox, 864) · wesley bizarro plot v5 §3, §6, §9 · Wesley deep-characterization pass + The Work / ritual-as-human-trials (conversation, 2026-06) · **Session 9 play and prep conversation, 2026-10-17** (Historical Society fellow; met Bash; descendants answer; threshold-rule edge) · **Ep5 design conversation, 2026-10-17** (death-in-dungeon relic ruling; Episode 5 cold open and mirror retrieval)
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
