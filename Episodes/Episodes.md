@@ -27,18 +27,19 @@ The **foreground of play** — Monster-of-the-Week episodes, each with town inve
 | 1 | [[Episode 1 — The Dare]] | Mid-June | [[Ricky Vance]] (seeded) | **played** (Sessions 1–2) |
 | 2 | [[Episode 2 — The Hush]] | Mid–late June | [[Ricky Vance]] | **played** (Sessions 3–4) |
 | 3 | [[Episode 3 — Second Shift]] | Early July | [[Ren Sołtys]] (debut) | **played** (Sessions 5–8) — party now **level 3** |
-| 4 | [[Episode 4 — The Crossing]] | Mid July | [[Eddie Park]] (debut) | outline — **next** |
-| 5 | [[Episode 5 — The Mirror]] | Late July | [[Zander Pruitt]] (debut) | **draft** — redesigned 2026-10-17 |
+| 4 | [[Episode 4 — The Crossing]] | Mid July | [[Eddie Park]] (debut) | **played** (Sessions 9–12) — party now **level 4** |
+| 5 | [[Episode 5 — The Mirror]] | Late July | [[Zander Pruitt]] (debut) | **draft — next** (redesigned 2026-10-17) |
 
-**Run materials.** Ep1: [[Session 1 — The Dare]] · [[Session 1 — DM Screen]] · [[Episode 1 — The Dare — Play Log]]. Ep2: [[Episode 2 — The Hush — Town-Time Investigation Map]] · [[Episode 2 — The Hush — Play Log]]. Ep3: [[Session 5 — Second Shift]] · [[Session 6 — Second Shift]] · [[Session 7 — Second Shift]] · [[Session 8 — Second Shift]] (play logs) · [[The Siren]] · [[The Spiral Stair Room]] · [[The Debrief Station]] · [[Ren Sołtys]] · [[Ruth Bielak]] · [[Stan Prokop]]. Ep4: [[Ghosts]] · [[Nullprints]] · [[Lowell Brandt]] · [[The Wash]] · [[The Pit Room]]. Ep5: [[Episode 5 — The Mirror]] · [[The Mercer Mirror]] · [[The Long Gallery]] · [[Floor 2 — The Works]] · [[The Gremlins]] · [[Zander Pruitt]] · [[Russ]] · [[Panels]] · [[Jerry]].
+**Run materials.** Ep1: [[Session 1 — The Dare]] · [[Session 1 — DM Screen]] · [[Episode 1 — The Dare — Play Log]]. Ep2: [[Episode 2 — The Hush — Town-Time Investigation Map]] · [[Episode 2 — The Hush — Play Log]]. Ep3: [[Session 5 — Second Shift]] · [[Session 6 — Second Shift]] · [[Session 7 — Second Shift]] · [[Session 8 — Second Shift]] (play logs) · [[The Siren]] · [[The Spiral Stair Room]] · [[The Debrief Station]] · [[Ren Sołtys]] · [[Ruth Bielak]] · [[Stan Prokop]]. Ep4: [[Session 9 — The Crossing Remembers]] · [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]] (play logs) · [[Ghosts]] · [[Nullprints]] · [[Lowell Brandt]] · [[The Wash]] · [[The Pit Room]]. Ep5: [[Episode 5 — The Mirror]] · [[The Mercer Mirror]] · [[The Long Gallery]] · [[Floor 2 — The Works]] · [[The Gremlins]] · [[Zander Pruitt]] · [[Russ]] · [[Panels]] · [[Jerry]].
 
-> [!danger] Where Episode 4 opens (after [[Session 8 — Second Shift|Session 8]])
-> **The morning after the Siren.** Full handoff in [[Episode 4 — The Crossing]].
-> - **Heat checks** for Bash, Gern and Tank (out ~2–5 a.m.; Gern and Tank strict). **[[Old Man]] is hollowed** (Pit Room) — lax parents, heat glossed this time.
-> - **[[Ren Sołtys|Ren]] and [[Tomek Sołtys|Tomek]] are both hollow.** The party holds Ren's notebook and **has read it.** Gern plans to go find her.
-> - **[[Dominique Ferraro|Dominique]] wasn't told** they went back down.
-> - New in hand: [[The Stone of Quietude]], [[The Reading Glass]] (Gern), Mercer's paper III, a one-way exit from mid–Floor 1.
-> - **Table moves to Wednesdays, 7 p.m.**
+> [!danger] Where Episode 5 opens (after [[Session 12 — The Toll|Session 12]])
+> **Lowell is released, Denny is cured, and the party is level 4.** Full as-played summary in [[Episode 4 — The Crossing]].
+> - **[[Old Man]] has asked Wesley for a job at [[The Community Center]].** Wesley was delighted.
+> - **[[Ren Sołtys|Ren]] has her notebook back** and wakes ~Saturday 20 July, with Tomek still gone. Old Man holds her question list.
+> - **Wesley's threads this week:** Alma (the cure came from under the mill), Mrs. Sołtys, Bash's thanks for the photocopies, Old Man's job ask. Whether he knows they delve is open.
+> - **Floor 2:** the Tollgate Foreman has a beer mug and a lie about a "boss." His fate after the Wash fight is open.
+> - **Unplayed and available:** the [Ep4 epilogue sheet](https://claude.ai/artifact/5rd1x7BYWrCWg127mgsWvx) for the week between.
+> - **DM intent:** the vampire arc may run two parts (Ep5–6). Failing the Ep6 ritual looses the vampire on the town as the new big bad. See [[Episode 5 — The Mirror]].
 
 > [!note] Ep3 was the first Wesley-caused monster — and the first sigil-clear
 > [[The Hush]] had nothing to do with him. **From [[Episode 3 — Second Shift]] on, the monster of the week exists *because* of something he did** — unattributed, but true on the DM side, so he becomes the common denominator once the players start connecting episodes. **The party cleared his Room-8 sigil in Session 8**, costing him delve progress they'll never know about. **[[Episode 4 — The Crossing|Ep4]] opens [[Floor 2 — The Works|Floor 2]]** — [[The Pit Room]] is now the *gate* rather than the objective, and the episode's target is [[The Wash]], the second room of Floor 2. **[[Episode 5 — The Mirror|Ep5]] then runs on Floor 2**, so the party's first two delve floors carry three consecutive episodes.
@@ -88,3 +89,5 @@ SORT type ASC, file.name ASC
 
 ## Source
 Wesley Bizarro Plot v5 §7; Campaign Bible v0.4 §17, §19, §16; pilot split + unnumbered-bank convention (2026-07); Session-4 reconciliation and the 3→4 renumber (2026-08-14). **2026-08-29:** Session 5 logged, Ep3 marked in-play with the Session-6 open decisions, recruit ledger rebuilt with hollowing drivers, and the silver-mirror hook wired to [[Episode — The Mirror]]. **2026-09-13:** The Mirror promoted to slot 5 and its featured Rival flagged as an open decision (Eddie-again vs. Zander-debut); Ep4's Floor-2 handoff corrected ([[The Wash]], not [[The Pit Room]]); Ep4/Ep5 run materials added; The Click re-pointed at the post-Ep5 slot. **2026-10-01:** Ep3 closed (Sessions 5–8, level 3); "Where Episode 4 opens" replaces the stale Session-6 callout; Ren's hollowing marked done; Ep5 and Hungry House notes from S8. **2026-10-17:** Ep5 rebuilt as [[Episode 5 — The Mirror]] (vampire / Zander / item race); old Ep5 notes tombstoned; Rival decision resolved; recruit ledger and run materials updated.
+
+*Episode 4 as played logged 2026-12-16: [[Session 10 — The White Print]] · [[Session 11 — The Vigil]] · [[Session 12 — The Toll]].*
